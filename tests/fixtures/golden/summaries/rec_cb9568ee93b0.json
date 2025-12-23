@@ -1,0 +1,23 @@
+{
+  "recording_id": "rec_cb9568ee93b0",
+  "created_at": "FIXED",
+  "summary": {
+    "title": "Blackbox Pipeline Test",
+    "summary": "This short test recording confirms the pipeline can ingest, transcribe, and summarize audio locally. It is designed to validate deterministic artifact outputs.",
+    "action_items": [],
+    "key_decisions": [],
+    "main_topics": [
+      "pipeline validation",
+      "local transcription"
+    ],
+    "follow_ups": []
+  },
+  "metadata": {
+    "stage": "summarize",
+    "backend": "llamacpp",
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+    "n_ctx": 4096,
+    "temperature": 0.2,
+    "prompt_version": "v1"
+  }
+}

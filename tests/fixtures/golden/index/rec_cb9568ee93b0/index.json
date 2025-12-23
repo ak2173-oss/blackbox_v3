@@ -1,0 +1,33 @@
+{
+  "recording_id": "rec_cb9568ee93b0",
+  "created_at": "FIXED",
+  "chunks": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "text": "Hello world from Blackbox. This is a short test recording. We are validating the pipeline."
+    }
+  ],
+  "index": {
+    "idf": {
+      "validating": 0.28768207245178085,
+      "this": 0.28768207245178085,
+      "world": 0.28768207245178085,
+      "test": 0.28768207245178085,
+      "blackbox.": 0.28768207245178085,
+      "recording.": 0.28768207245178085,
+      "are": 0.28768207245178085,
+      "hello": 0.28768207245178085,
+      "pipeline.": 0.28768207245178085,
+      "short": 0.28768207245178085,
+      "is": 0.28768207245178085,
+      "from": 0.28768207245178085,
+      "we": 0.28768207245178085,
+      "a": 0.28768207245178085,
+      "the": 0.28768207245178085
+    },
+    "avg_doc_len": 15.0,
+    "k1": 1.5,
+    "b": 0.75
+  }
+}

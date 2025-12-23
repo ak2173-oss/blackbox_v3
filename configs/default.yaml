@@ -1,0 +1,36 @@
+asr:
+  model: small.en
+  device: cuda
+  compute_type: float16
+  beam_size: 1
+  best_of: 1
+  temperature: 0.0
+  cpu_threads: 4
+  num_workers: 4
+  batch_size: 16
+  chunk_seconds: 45
+  chunk_overlap_seconds: 3
+  vad:
+    enabled: true
+    threshold: 0.5
+    min_speech_duration_ms: 250
+    min_silence_duration_ms: 500
+
+llm:
+  backend: llamacpp
+  model: Qwen2.5-7B-Instruct-Q4_K_M.gguf
+  base_url: http://localhost:8080
+  n_ctx: 4096
+  temperature: 0.2
+  max_tokens: 512
+  timeout: 300
+  prompt_version: v1
+
+chat:
+  top_k: 8
+  max_chunks_tokens: 1500
+  citation_format: "[mm:ss–mm:ss]"
+
+chunking:
+  strategy: seconds
+  max_seconds: 45

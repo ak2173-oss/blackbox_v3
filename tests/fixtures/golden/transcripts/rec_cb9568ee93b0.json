@@ -1,0 +1,28 @@
+{
+  "recording_id": "rec_cb9568ee93b0",
+  "created_at": "FIXED",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "Hello world from Blackbox."
+    },
+    {
+      "start": 1.2,
+      "end": 2.8,
+      "text": "This is a short test recording."
+    },
+    {
+      "start": 3.0,
+      "end": 4.5,
+      "text": "We are validating the pipeline."
+    }
+  ],
+  "metadata": {
+    "language": "en",
+    "duration": 4.5,
+    "model": "small.en",
+    "device": "cuda",
+    "compute_type": "float16"
+  }
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blackbox-v3-pipeline"
+version = "0.1.0"
+description = "Offline, artifact-first voice transcription and analysis pipeline"
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Blackbox" }]
+dependencies = [
+  "faster-whisper",
+  "pyyaml",
+  "requests",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+blackbox = "blackbox.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
